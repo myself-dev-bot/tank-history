@@ -1,0 +1,27 @@
+﻿id,name,en,country,generation,year,weight,crew,gun,autoloader,hp,pwr,speed,range,armor,aps,digital,confidence,note,url
+type-59,59式,Type 59,中国,1,1959,36,4,100,False,520,14.4,50,450,铸造炮塔 / 焊接车体,—,none,high,T-54A 仿制；结构简单可靠，但人机工程/火控/防护均已过时。,world/china/type-59/index.html
+type-62,62式,Type 62,中国,1,1963,21,4,85,False,430,20.5,60,500,均质钢 12.5–50 mm,—,none,high,59 式缩小版，为山地/水网设计；轻便但装甲薄、火力弱。,world/china/type-62/index.html
+type-63,63式,Type 63,中国,1,1963,19.8,4,85,False,402,20.3,64,370,焊接钢 10–14 mm,—,none,high,两栖坦克，船形车体/喷水推进；水上 12 km/h，防护极弱。,world/china/type-63/index.html
+type-69,69式,Type 69,中国,1+,1972,36.7,4,100,False,580,15.8,50,440,铸造钢 203 mm,—,laser rangefinder,high,第一次自主研制；滑膛炮/激光测距/红外，但底盘/防护仍旧，可靠性差。,world/china/type-69/index.html
+type-80,80/88式,Type 80/88,中国,2,1988,38,4,105,False,730,19.2,57,500,复合装甲 + 爆反（后期）,—,digital ballistic computer,medium,六对负重轮、焊接炮塔/复合装甲；发动机可靠性与维修性是主要局限。,world/china/type-80/index.html
+type-96,96式,Type 96,中国,2+,1997,41,3,125,True,730,17.8,65,400,复合装甲 + FY-4 爆反,—,ISFCS-212,high,低成本三代主力；125 mm 自动装弹，但车长无独立热像、空间拥挤。,world/china/type-96/index.html
+type-99a,99A,Type 99A,中国,3,2011,55,3,125,True,1500,27.3,76,600,复合装甲 + 爆反,部分,digital battle management,high,重型三代核心；1500 hp、猎-歼、数字化，但重/贵、后勤压力大。,world/china/type-99/index.html
+type-15,15式,Type 15,中国,3,2016,35,3,105,True,1000,28.6,70,469,复合装甲 + 爆反,VT-5 可选,digital FCS + laser warning,high,高原轻坦；尾舱自动装弹、液气悬挂、制氧，战略机动性极强但装甲薄。,world/china/type-15/index.html
+type-100,100式,Type 100,中国,4,2025,40,3,105,True,1500,37.5,80,,复合装甲 + 2×GL-6 APS,2×GL-6,4 面雷达 + 无人机协同,low,无人炮塔/乘员安全舱/混合动力；尚未经实战验证。,world/china/type-100/index.html
+vt-1,VT-1 / MBT-2000,VT-1 / MBT-2000,中国（外贸）,2+,2001,46,3,125,True,1200,26.1,72,500,复合装甲 + 爆反,—,FCS,high,巴基斯坦 Al-Khalid 的技术源头；125 mm/自动装弹/1200 hp，性价比高。,world/china/vt-1/index.html
+vt-4,VT-4 / VT-4B,VT-4 / VT-4B,中国（外贸）,3,2017,52,3,125,True,1200,23.1,70,500,复合装甲 + FY-4 爆反,GL5 可选 / VT-4B GL-6 同类,hunter-killer / 360 EO,high,外贸高端主力；VT-4B 加 30 mm 遥控炮/4 面 APS 雷达/反无人机。,world/china/vt-4/index.html
+vt-5,VT-5,VT-5,中国（外贸）,3,2018,35,3,105,True,1000,28.6,70,469,复合装甲 + 爆反,可选,digital FCS,high,15 式外贸版；轻、液气悬挂、105 mm 尾舱自动装弹，防护有限。,world/china/vt-5/index.html
+m1a2,M1A2 SEPv3,M1A2 SEPv3,美国,3+,2017,73.6,4,120,False,1500,20.4,67,426,复合/贫铀,Trophy,high,high,重装甲/燃气轮机/4 人乘员；信息化强，后勤压力大。,world/usa/m1a2/index.html
+abramsx,AbramsX,AbramsX,美国,4,2022,60,3,120,True,,,,,复合装甲,未公布,high,medium,技术验证车：无人炮塔、3 人车体、混合动力、360° 传感器；未量产。,world/usa/abramsx/index.html
+leopard2,Leopard 2A7A1,Leopard 2A7A1,德国,3+,2021,64.3,4,120,False,1500,23.3,68,450,复合装甲,Trophy,high,high,欧洲标准重型坦克；120 mm 滑膛炮 + Trophy。,world/germany/leopard2/index.html
+leopard2a8,Leopard 2A8,Leopard 2A8,德国,3+,2025,66.5,4,120,False,1500,22.6,68,450,复合装甲,Trophy,high,high,Leopard 2 最新量产型：120 mm L55A1、Trophy APS、加强装甲；4 人 + 1500 hp。,world/germany/leopard2a8/index.html
+t90m,T-90M,T-90M,俄罗斯,3+,2020,46.5,3,125,True,1130,24.3,60,550,复合 + Relikt 爆反,部分,medium,high,125 mm 自动装弹、Relikt 爆反；体重较轻，信息化略逊。,world/russia/t90m/index.html
+t14,T-14 Armata,T-14 Armata,俄罗斯,4,2015,55,3,125,True,1500,27.3,80,500,复合装甲 + Afganit APS,Afganit,high,medium,无人炮塔、Afganit APS、125 mm 2A82-1M；俄罗斯现役代表型号，但产量/部署有限。,world/russia/t14/index.html
+t80bvm,T-80BVM,T-80BVM,俄罗斯,3,2017,46,3,125,True,1250,27.2,70,500,复合 + Relikt 爆反,—,medium,high,燃气轮机、机动性强；油耗/后勤压力大。,world/russia/t80bvm/index.html
+challenger3,Challenger 3,Challenger 3,英国,3+,2027,66,4,120,False,1500,22.7,60,500,Dorchester/复合,Trophy,high,high,挑战者 2 升级；120 mm 滑膛炮 + Trophy，防护强/体重高。,world/uk/challenger3/index.html
+leclerc,Leclerc XLR,Leclerc XLR,法国,3+,2022,57.4,3,120,True,1500,26.1,71,550,复合装甲,可选,high,high,3 人 + 自动装弹，机动性好；装甲相对轻。,world/france/leclerc/index.html
+k2,K2 Black Panther,K2 Black Panther,韩国,3+,2014,55,3,120,True,1500,27.3,70,450,复合 + 爆反,可选,high,high,自动装弹、液气悬挂、信息化高；面向出口市场。,world/south-korea/k2/index.html
+type10,Type 10,Type 10,日本,3+,2012,44,3,120,True,1200,27.3,70,440,复合装甲,可选,high,high,轻量化 3 人坦克，C4I/机动性好；防护相对有限。,world/japan/type10/index.html
+merkava,Merkava 4M,Merkava 4M,以色列,3+,2004,65,4,120,False,1500,23.1,64,500,模块化复合,Trophy,high,high,前置发动机/乘员舱后置，生存性设计独特。,world/israel/merkava/index.html
+arjun,Arjun Mk1A,Arjun Mk1A,印度,3,2021,68,4,120,False,1400,20.6,70,450,复合 + 爆反,—,medium,medium,68 吨级、120 mm 线膛炮；体重/后勤是主要问题。,world/india/arjun/index.html
+altay,Altay,Altay,土耳其,3+,2025,65,4,120,False,1500,23.1,70,500,复合装甲,可选,high,medium,韩国 K2 技术转移；发动机国产化是瓶颈。,world/turkey/altay/index.html

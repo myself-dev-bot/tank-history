@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比系统 · 坦克发展史</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body><header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><b>坦克发展史</b><span>TANK HISTORY</span></a>
+<button class="nav-toggle" aria-label="菜单">菜单</button><nav class="nav"><a href="index.html" class="">坦克发展史</a><a href="compare.html" class="active">对比系统</a><a href="world/index.html" class="">世界坦克</a><a href="gallery/index.html">总图包</a><a href="methodology.html">研究方法</a></nav>
+</div></header><main class="compare-page"><div class="wrap">
+<div class="breadcrumb"><a href="index.html">坦克发展史</a><span>/</span>对比系统</div>
+<div class="kicker" style="margin-top:16px">COMPARE · 12 + 14</div><h1 class="display" style="font-size:clamp(34px,5vw,58px);margin:8px 0 6px">对比看板</h1>
+<p class="lede">点击表头排序，点击行选择（最多 4 辆）。柱长按全部数据的最大值归一化；空白 = 未公开/不适用。</p>
+<div class="compare-controls"><input id="q" placeholder="搜索型号 / 国家 / 关键词…"><select id="country"><option value="all">全部</option><option value="cn">仅中国</option><option value="other">仅外国</option></select>
+<select id="gen"><option value="all">全部世代</option><option value="1">1 / 1+</option><option value="2">2 / 2+</option><option value="3">3 / 3+</option><option value="4">4</option></select>
+<button class="btn" id="clear">清空选择</button><div style="margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--muted)">显示 <b id="shown">0</b> / <b id="total">0</b> · 已选 <b id="selcount">0</b></div></div>
+<div class="compare-table-wrap"><table class="compare-table"><thead><tr>
+<th data-k="name">型号</th><th data-k="country">国家</th><th data-k="generation">世代</th><th data-k="weight" class="num">重量 t</th><th data-k="crew" class="num">乘员</th><th data-k="gun" class="num">主炮 mm</th><th data-k="autoloader">自动装弹</th><th data-k="hp" class="num">功率 hp</th><th data-k="pwr" class="num">hp/t</th><th data-k="speed" class="num">速度 km/h</th><th data-k="aps">APS</th><th data-k="digital">信息化</th>
+</tr></thead><tbody id="tbody"></tbody></table></div>
+<div class="compare-panel"><h2>选中对比</h2><div class="hint">最多 4 辆；红色 = 中国，绿色 = 外国。</div><div class="bars" id="bars"></div><div class="notes" id="notes"></div></div></div></main>
+<footer class="footer"><div class="wrap footer-inner"><div><b>坦克发展史</b><br>结构、火力与生存的迭代 · 公开资料研究 · <a href="参考资料.md">资料来源</a> · <a href="methodology.html">研究方法</a> · <a href="sponsor.html">赞助</a></div>
+<div>数据版本 2026-12-08 · 图片来自 Wikimedia Commons / 公开报道<br>本站为静态站点，离线可开；世界坦克板块待扩展。</div></div></footer>
+<script src="assets/data/tanks.js"></script><script src="assets/js/compare.js"></script><script src="assets/js/site.js"></script></body></html>
